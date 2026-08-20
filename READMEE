@@ -1,0 +1,18 @@
+CS 305 Portfolio Artifact
+Artemis Financial Practices for Secure Software
+
+Reflection
+
+Artemis Financial is a financial consulting company that creates personalized financial plans for its customers. The company wanted to improve the security of its web application and protect sensitive financial information. My job was to identify security weaknesses and improve the application by adding secure communication, data verification, and stronger coding practices.
+
+I believe I did well identifying specific vulnerabilities instead of only giving general security recommendations. During the manual review, I found problems such as hardcoded database credentials, missing input validation, exposed endpoints, and outdated dependencies. I also used OWASP Dependency-Check to identify known vulnerabilities in the application’s third-party libraries. Secure coding is important because it protects customer information, prevents unauthorized access, and reduces the chance of a security breach. Strong software security also helps a company maintain customer trust and avoid financial or legal problems.
+
+The most challenging part of the vulnerability assessment was reviewing the dependency-check results. The scan found many vulnerabilities, so I had to determine which dependencies created the greatest risks and what updates were needed. This was also helpful because it showed me how outdated libraries can make an application vulnerable even when the application code still works.
+
+I increased the layers of security by creating a certificate with Java Keytool, changing the application from HTTP to HTTPS, and using SHA-256 to verify data integrity. I also recommended input validation, authentication and authorization, secure credential storage, controlled error handling, and updated dependencies. In the future, I would use manual code reviews, OWASP Dependency-Check, current CVE information, and security testing to assess vulnerabilities and select the correct mitigation techniques.
+
+I made sure the application remained functional by running it after each change and testing the HTTPS endpoint in the browser. I confirmed that the SHA-256 checksum was generated correctly and that the data-integrity verification passed. After refactoring the application, I ran OWASP Dependency-Check again and reviewed the results to make sure I had not introduced new vulnerabilities. I also used functional testing to confirm that the application still worked as expected.
+
+Some useful resources and tools from this project were Maven, Spring Boot, Java Keytool, SHA-256, SSL/TLS certificates, OWASP Dependency-Check, manual code review, input validation, and secure error handling. These tools and practices will help me in future assignments because they provide a clear process for finding, fixing, and verifying software security problems.
+
+I would show future employers my completed secure software report, dependency-check results, certificate configuration, HTTPS implementation, and SHA-256 checksum verification. These items demonstrate that I can review an existing application, identify security risks, make security improvements, and test the application afterward to confirm that it is both functional and secure.
